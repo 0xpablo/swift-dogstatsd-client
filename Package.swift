@@ -15,7 +15,7 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/0xpablo/swift-statsd-client.git", branch: "statsd-udp-transport"),
+        .package(url: "https://github.com/0xpablo/swift-statsd-client.git", exact: "1.1.1-goodnotes.1"),
         .package(url: "https://github.com/apple/swift-metrics.git", "1.0.0"..<"3.0.0"),
         .package(url: "https://github.com/apple/swift-nio.git", from: "2.0.0"),
     ],
