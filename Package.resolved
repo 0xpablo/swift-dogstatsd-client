@@ -1,5 +1,5 @@
 {
-  "originHash" : "fd70307d161395dc5e3cbdc842c4505ffdb815a161e1931be581e68760b46aa6",
+  "originHash" : "f9b975a03d62402cb3efcc99be351d9ce3d8a766c2d7fc3aecba9676219dadcd",
   "pins" : [
     {
       "identity" : "swift-atomics",
@@ -43,7 +43,7 @@
       "location" : "https://github.com/0xpablo/swift-statsd-client.git",
       "state" : {
         "revision" : "3e269a324c56b8a308c6772c815f477432c54609",
-        "version" : "1.1.1-goodnotes.1"
+        "version" : "1.1.1-0xpablo.1"
       }
     },
     {
